@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio+ AI",
+  "description": "Offline Portfolio App with RAG AI Chatbot, local database management and custom styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
